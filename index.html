@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IcanTradingAcademy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="ticker">
+  <div class="ticker-track">
+    EUR/USD 1.0843 ▲ 0.12% &nbsp;&nbsp; 
+    GBP/USD 1.2731 ▼ 0.08% &nbsp;&nbsp;
+    USD/JPY 149.82 ▲ 0.21% &nbsp;&nbsp;
+    XAU/USD 2034.12 ▲ 0.45% &nbsp;&nbsp;
+    NAS100 17654.30 ▲ 0.34% &nbsp;&nbsp;
+  </div>
+</div>
+
+
+<div class="top-bar">
+    <div class="logo">IcanTradingAcademy</div>
+    <div class="auth-links">
+        <a href="login.html">Sign in</a>
+        <a href="signup.html">Join Free</a>
+	<button id="darkModeToggle" class="dark-toggle">🌙</button>
+    </div>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">Courses</a>
+    <a href="strategies.html">Strategies</a>
+    <a href="resources.html">Resources</a>
+    <a href="forum.html">Forum</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Forex Education Reimagined</h1>
+    <p>Join thousands of traders mastering the markets.</p>
+    <a href="#" class="cta-btn">Start Free Trial</a>
+</section>
+
+<section class="stats">
+    <div class="stat">
+        <h2 id="volume">0</h2>
+        <p>Daily Market Volume ($)</p>
+    </div>
+    <div class="stat">
+        <h2 id="students">0</h2>
+        <p>Enrolled Students</p>
+    </div>
+    <div class="stat">
+        <h2 id="countries">0</h2>
+        <p>Countries Reached</p>
+    </div>
+</section>
+
+<section class="investor">
+  <h2>Backed by 5,000+ Serious Traders</h2>
+  <p>
+    IcanTradingAcademy is redefining online trading education with structured curriculum,
+    real-time market insights, and community-driven growth.
+  </p>
+
+  <div class="investor-stats">
+    <div>
+      <h3>$7T+</h3>
+      <p>Daily Market Volume</p>
+    </div>
+
+    <div>
+      <h3>15,230+</h3>
+      <p>Active Students</p>
+    </div>
+
+    <div>
+      <h3>63</h3>
+      <p>Countries Reached</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="pricing">
+    <h2>Pricing Plans</h2>
+    <div class="pricing-container">
+        <div class="plan">
+            <h3>Starter</h3>
+            <h4>$49/lifetime</h4>
+            <ul>
+                <li>Basic Lessons</li>
+                <li>Market News</li>
+                <li>Community Access</li>
+            </ul>
+            <a href="signup.html" class="cta-btn">Get Started</a>
+        </div>
+
+        <div class="plan">
+            <h3>Pro</h3>
+            <h4>$99/lifetime</h4>
+            <ul>
+                <li>Advanced Strategies</li>
+                <li>Live Webinars</li>
+                <li>Private Forum</li>
+            </ul>
+            <a href="checkout.html?plan=pro" class="cta-btn">Upgrade</a>
+        </div>
+
+        <div class="plan">
+            <h3>Elite</h3>
+            <h4>$149/lifetime</h4>
+            <ul>
+                <li>1-on-1 Mentorship</li>
+                <li>Trade Signals</li>
+                <li>Priority Support</li>
+            </ul>
+            <a href="checkout.html?plan=elite" class="cta-btn">Join Elite</a>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>What Our Students Say</h2>
+    <div class="testimonial-slider">
+        <div class="slide active">"This academy changed my trading mindset completely!" – Alex K.</div>
+        <div class="slide">"The risk management lessons alone are worth the subscription." – Maria T.</div>
+        <div class="slide">"Clear, simple, and powerful education." – Daniel R.</div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 IcanTradingAcademy | IT245 Project</p>
+</footer>
+
+<script>
+function animateCounter(id, target) {
+    let count = 0;
+    let speed = target / 100;
+    let update = setInterval(function() {
+        count += speed;
+        if (count >= target) {
+            count = target;
+            clearInterval(update);
+        }
+        document.getElementById(id).innerText = Math.floor(count).toLocaleString();
+    }, 20);
+}
+
+animateCounter("volume", 7000000000000);
+animateCounter("students", 15230);
+animateCounter("countries", 63);
+
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+setInterval(() => {
+    slides[current].classList.remove("active");
+    current = (current + 1) % slides.length;
+    slides[current].classList.add("active");
+}, 3000);
+</script>
+
+<script>
+document.getElementById("darkModeToggle")
+.addEventListener("click", function() {
+  document.body.classList.toggle("dark-mode");
+});
+</script>
+
+</body>
+</html>
